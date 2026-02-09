@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UOH GPA & CGPA Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <div id="logo-placeholder">
+   <img src="logo-uoh.png" alt="UOH Logo" height="90">
+
+    </div>
+
+    <h1>University of Haripur GPA & CGPA Calculator</h1>
+
+    <label>Number of Semesters:</label>
+    <input type="number" id="numSemesters" min="1" max="12" placeholder="Enter number of semesters">
+    <button onclick="generateSemesterInputs()">Next ➡</button>
+
+    <div id="semesterInputs"></div>
+
+    <button id="calculateBtn" onclick="calculateCGPA()" style="display:none;"> Calculate GPA & CGPA</button>
+
+    <div id="results"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
